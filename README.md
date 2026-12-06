@@ -22,7 +22,7 @@ Work with: Professional Reverse Engineering, Web Crawlers & Anti-bot.
 ### Languages and Tools
 <p align="left"> 
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,go" />
+    <img src="https://skillicons.dev/icons?i=rust,go,python,typescript" />
   </a>
 </p>
 
